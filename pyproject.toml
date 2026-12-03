@@ -1,0 +1,23 @@
+[project]
+name = "reviewops"
+version = "0.1.0"
+description = "Workforce lifecycle tooling for a human review team: capacity plan, access review, reviewer QA, vendor scorecard."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+reviewops = "reviewops.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["reviewops"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

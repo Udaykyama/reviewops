@@ -1,0 +1,13 @@
+{
+  "hours_per_week": 40,
+  "shrinkage": 0.3,
+  "occupancy": 0.85,
+  "qa_overlap": 0.1,
+  "weekly_attrition": 0.015,
+  "lead_time_weeks": 3,
+  "ramp": [
+    0.25,
+    0.5,
+    0.75
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "revocation_sla_hours": 24,
+  "roles": {
+    "reviewer": [
+      "review-tool:queue.read",
+      "review-tool:label.write",
+      "wiki:read"
+    ],
+    "senior_reviewer": [
+      "review-tool:queue.read",
+      "review-tool:label.write",
+      "review-tool:escalate",
+      "wiki:read"
+    ],
+    "qa_lead": [
+      "review-tool:queue.read",
+      "review-tool:label.write",
+      "review-tool:escalate",
+      "review-tool:qa.audit",
+      "data-warehouse:query",
+      "wiki:read"
+    ]
+  },
+  "restricted_by_worker_type": {
+    "bpo": [
+      "data-warehouse:export",
+      "admin-console:user.manage"
+    ],
+    "contractor": [
+      "data-warehouse:export",
+      "admin-console:user.manage"
+    ]
+  }
+}
